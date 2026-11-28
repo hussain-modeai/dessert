@@ -7,8 +7,11 @@ Research and planning for a faceless dessert content channel and a "No Oven Dess
 | File | What it is |
 |---|---|
 | `one-page-summary.pdf` | The 10 decisions to make first |
+| `report.pdf` | Full research report: findings, method, AI vs real, ranked ideas, target assessment |
+| `plan.md` / `plan.xlsx` | 30 day master plan for 5 platforms and its tracker |
 | `buyer-audience-report.pdf` | Buyer personas, geography, competitors, formats ranked by buyer fit |
-| `plan-with-product-funnel.md` | 30 day content plan with lead capture and email funnel |
+| `plan-with-product-funnel.md` / `.xlsx` | 30 day content plan with lead capture and email funnel, and its tracker |
+| `product-launch-plan.md` | Recipe book concept, pricing, store choice, launch checklist |
 | `data/accounts.csv` | 237 dessert accounts studied (platform, followers, format, AI or real, growth metrics) |
 
-Not yet added: `report`, `plan.md`, the `.xlsx` trackers, `product-launch-plan.md`, `videos.csv`, charts and scripts.
+Not yet added: `report.md`, `buyer-audience-report.md`, `one-page-summary.md`, `videos.csv` and the other data files, charts, scripts and sources.
