@@ -34,6 +34,12 @@ Faceless dessert content accounts on 5 platforms (TikTok, YouTube, Instagram, Fa
 - Book: "No Oven Desserts: 40 Easy Sweets I Tested Twice", 5 chapters x 8 recipes, PDF, grams + cups. $19 launch week (days 45-51), $24 regular, $29 bundle, 40% regional coupon. Sell on Gumroad (merchant of record); Salla for a later Arabic edition.
 - Tax, refunds, health claims and brand names in titles need professional checks.
 
+## Current task (open): 20 dessert channel concepts
+User's brief (2026-11-28): using all the research above, propose 20 conceptual dessert channels / accounts for YouTube, Instagram, TikTok, Facebook and X. Result oriented: maximum views, comments, shares, followers / subscribers per video. Research deeply (credits are not a concern) and be very specific about what you search; plan from what is proven, no guarantees. The user has not read the research yet, so ground each concept in its evidence.
+- After the user picks 2 of the 20: generate the videos in Google Flow through Claude in Chrome (user approves each), and any voiceover in ElevenLabs through Claude in Chrome.
+- Chrome, Flow and ElevenLabs only work from a Claude Code session on the user's Mac (`claude --chrome`), not from a cloud session.
+- Questions asked but not yet answered (confirm before starting; proposed defaults in brackets): footage AI only or AI + real hands-only filming [mix]; pure engagement or also the recipe book [engagement first, book as tiebreaker]; language [English + some Arabic/Gulf]; live research on YouTube / TikTok / vidIQ / Social Blade via Chrome [yes, on the Mac session].
+
 ## Working notes
 - Writing style used for the user's docs: plain sentences, no hyphenated compounds where avoidable, label every number as measured / reported / assumption.
 - Commit directly to `main`; pushes to this repo work.
