@@ -13,6 +13,18 @@ Faceless dessert content accounts on 5 platforms (TikTok, YouTube, Instagram, Fa
 - `plan-with-product-funnel.md` + `.xlsx`: same calendar with buyer fit purpose, lead capture, email sequence; tabs incl. Funnel, Content mix.
 - `product-launch-plan.md`: book concept, pricing, store, launch from day 31.
 - `data/accounts.csv` (237 accounts), `data/videos.csv` (6,873 videos).
+- `channel-concepts.md`: 20 channel concepts ranked by evidence (added 2026-11-30), plus a live recheck of the niche.
+
+## Live recheck 2026-11-30 (browser: YouTube, TikTok, Instagram, vidIQ, Social Blade)
+Done for `channel-concepts.md`. Three findings contradict `plan.md`:
+- F1 glass AI ASMR is dead: best upload in 30 days across all YouTube search = 6,726 views (was 273K-1.3M in the sample). Remove its daily slot.
+- F2 "which would you choose" is cold on YouTube (45K down to 120 views); alive on TikTok only in personalised form (birth month, zodiac).
+- Long form (4-30 min) tops every "last 30 days by views" dessert query, not Shorts. Promote L1/L2 to the main slot.
+Growth counter-evidence to report finding 3 (survivors, found by view-sorted search, so ceiling not expectation): Blätterteig Meisterwerke (puff pastry only, joined 2025-10-09) +11,600 subs in 28 days from 5 uploads; Nancy's Kitchen Table (joined 2026-09-21) 10.6k subs in 68 days at 11.2 subs per 1k views; Dessertkünstler +11,000; Rosario Cooking +10,000; Sweet Country Cooking +9,000.
+New title grammar on top of search: prohibition or confession, then obstacle removed, then withheld result ("NEVER throw this away...", "I wish I knew this sooner...", "Brilliant puff pastry trick!").
+Recommendation made: keep the No Oven Club brand, rebuild the engine on weekly long form + voice. Second account only if wanted: Gulf Sweets Table for Ramadan 2027 (~8 Feb).
+Handles free on YouTube and Instagram: nooventclub, oldtrickkitchen, twoingredientclub, oneboxbakery, dessertcupsdaily, gulfsweetstable, spoonfullab. TikTok/Facebook/X not verified (TikTok check unreliable).
+Useful method: YouTube innertube search API from the page (`/youtubei/v1/search`, params `CAMSBAgEEAE%3D` = last 30 days sorted by views); vidIQ and Social Blade pages parse via same-origin fetch; Instagram handle check = no meta description means free.
 
 ## Key findings (measured unless noted)
 - Sample: 237 accounts, 6,873 videos, 112 top videos analysed frame by frame. YouTube (105 core channels) measured via vidIQ; TikTok/Instagram/Facebook/X partial (search snippets).
