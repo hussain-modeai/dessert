@@ -52,6 +52,13 @@ User's brief (2026-11-28): using all the research above, propose 20 conceptual d
 - Chrome, Flow and ElevenLabs only work from a Claude Code session on the user's Mac (`claude --chrome`), not from a cloud session.
 - Questions asked but not yet answered (confirm before starting; proposed defaults in brackets): footage AI only or AI + real hands-only filming [mix]; pure engagement or also the recipe book [engagement first, book as tiebreaker]; language [English + some Arabic/Gulf]; live research on YouTube / TikTok / vidIQ / Social Blade via Chrome [yes, on the Mac session].
 
+## Second project in this repo: ModeAI social strategy (`modeai-social-strategy/`, 2026-12-15)
+- ModeAI LLP (founder Hassan, mode-ai.co) is the user's software agency: custom software, CRMs, ERPs, n8n/Make/Zapier automation, AI agents incl. voice receptionists, Bubble apps, websites. User asked for research on what social content sells such services, ~100 accounts like Post Protocol, the best market, and 20 concepts with long term potential; motion graphics by Claude, Google Flow and free AI tools.
+- Delivered: `strategy.md`, page published as artifact "ModeAI social strategy" (https://claude.ai/artifact/EJe4XV2FJSf27Dvsd9hGD9), evidence in `evidence/`. Concepts live in `scripts/concepts.py`; run `scripts/build.py` after edits.
+- Recommendation: primary market AI receptionist / missed call systems for US home services (HVAC, plumbing, roofing, electrical), then US med spas (TX, FL), then property managers (FL); Gulf ERP e-invoicing only time boxed Jan to Jun 2027. Position on "receipts, not tutorials"; avoid the audience trap (AI agency YouTubers mostly sell courses). Post Protocol = @thepostprotocol, a small hook pack store (~35K IG).
+- Open decisions asked of the user: market approval, Hassan's voice/face, team size (Remotion free up to 3 employees), pilot pricing, Gulf yes/no, which clients can be filmed, whether site testimonials (Nexus Labs, Fynlo, Orion SaaS, Helion Tech, Metrify; not found online) are real.
+- Gaps: 71 of 111 accounts unconfirmed; page fetches blocked in cloud sessions; marketing connectors (Ahrefs, Similarweb) failed to connect. Next after decisions: 90 day calendar, scripts, demo lines, first motion graphics.
+
 ## Working notes
 - Writing style used for the user's docs: plain sentences, no hyphenated compounds where avoidable, label every number as measured / reported / assumption.
 - Commit directly to `main`; pushes to this repo work.

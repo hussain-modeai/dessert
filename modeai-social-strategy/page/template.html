@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ModeAI social strategy</title>
+<meta name="claude:search" content="A strategy document for a small software and AI automation agency: what social content has been shown to sell services, which buyer market to target first, and 20 content concepts graded by evidence. Laid out like an engineering datasheet with a cobalt title strip, ranked bar charts, filterable concept cards and decision lists. Also a content plan, a go to market brief and a social media playbook.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a0d18);--ink:light-dark(#0b0d14,#e9ecf6);--mute:light-dark(#4a5068,#a4abc4);--zone:light-dark(#eef2ff,#121a35);--line:light-dark(#d5dcf3,#26304f);--co:#1240e0;--coink:light-dark(#1240e0,#8aa5ff);--bar2:light-dark(#b9c7fb,#2b3d86);--bar3:light-dark(#dfe3ee,#2a2f43)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,system-ui,sans-serif;font-weight:600;line-height:1.08;margin:0}
+h1{font-size:clamp(32px,4.6vw,52px);max-width:22ch}
+h2{font-size:clamp(26px,3vw,36px);margin-bottom:8px}
+h3{font-size:20px}
+p{margin:0 0 12px;max-width:70ch}
+a{color:var(--coink)}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.strip{background:var(--co);color:#fff;padding-block:clamp(24px,3.4vw,44px)}
+.strip .meta{font-size:14px;opacity:.85;margin-bottom:14px}
+.strip .sub{font-size:18px;max-width:60ch;margin-top:14px;opacity:.95}
+.zone{background:var(--zone)}
+.lede{font-size:18px;color:var(--mute);max-width:70ch}
+.first{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:start}
+@media(max-width:860px){.first{grid-template-columns:minmax(0,1fr)}}
+ol.answer{margin:0;padding:0;list-style:none;counter-reset:a}
+ol.answer li{counter-increment:a;padding:12px 0 12px 44px;border-top:1px solid var(--line);position:relative}
+ol.answer li::before{content:counter(a);position:absolute;left:0;top:12px;width:30px;height:30px;border-radius:50%;background:var(--co);color:#fff;font:600 15px/30px "Space Grotesk",sans-serif;text-align:center}
+ol.answer b{display:block;font-family:"Space Grotesk",sans-serif;font-size:18px;font-weight:600}
+.panel{border:1px solid var(--line);background:var(--bg);padding:18px}
+.panel h3{margin-bottom:4px}
+.note{font-size:13px;color:var(--mute)}
+.bars{display:grid;gap:7px;margin-top:12px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) 92px;gap:10px;align-items:center}
+.row .lab{font-size:14px;line-height:1.3}
+.row .lab small{display:block;color:var(--mute);font-size:13px}
+.track{height:12px;background:var(--zone);margin-top:4px}
+.fill{height:12px;background:var(--bar3)}
+.fill.hi{background:var(--co)}.fill.mid{background:var(--bar2)}
+.tag{font:600 13px/1 "Space Grotesk",sans-serif;text-align:right}
+.tag.hi{color:var(--coink)}.tag.avoid{color:#c8371e}
+nav.scroll{display:flex;gap:6px;overflow-x:auto;padding:10px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg);white-space:nowrap}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:5}}
+nav.scroll a{flex:none;padding:8px 12px;border:1px solid var(--line);text-decoration:none;color:var(--ink);font-size:14px}
+nav.scroll a:hover{border-color:var(--co)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:18px 0 24px}
+.tile{border-top:3px solid var(--co);background:var(--zone);padding:14px}
+.tile .big{font:600 clamp(30px,3.4vw,42px)/1 "Space Grotesk",sans-serif;color:var(--coink)}
+.tile p{font-size:14px;margin:8px 0 0}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px)}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+ul.tight{margin:0;padding-left:20px}ul.tight li{margin:0 0 8px}
+.scrollx{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{font-family:"Space Grotesk",sans-serif;font-weight:600;background:var(--zone)}
+.quote{font:600 clamp(22px,2.6vw,30px)/1.2 "Space Grotesk",sans-serif;max-width:34ch;margin:8px 0 16px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0;margin:16px 0}
+.step{border-left:3px solid var(--co);padding:4px 14px 10px;margin-bottom:10px}
+.step b{display:block;font-family:"Space Grotesk",sans-serif}
+.step span{font-size:14px;color:var(--mute)}
+.mix{display:flex;height:34px;margin:10px 0 6px;font:600 14px/34px "Space Grotesk",sans-serif;color:#fff}
+.mix div{padding:0 10px;white-space:nowrap;overflow:hidden}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 18px}
+.filters button{font:500 15px Inter,sans-serif;min-height:44px;padding:0 14px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--co);border-color:var(--co);color:#fff}
+.filters button:focus-visible,nav.scroll a:focus-visible{outline:3px solid var(--coink);outline-offset:2px}
+.count{font-size:14px;color:var(--mute);margin-bottom:10px}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media(max-width:960px){.cards{grid-template-columns:minmax(0,1fr)}}
+.card{border:1px solid var(--line);background:var(--bg);padding:18px;display:flex;flex-direction:column;gap:10px}
+.card header{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:start}
+.num{font:700 34px/1 "Space Grotesk",sans-serif;color:var(--coink)}
+.card h3{font-size:22px}
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.b{font-size:13px;padding:3px 8px;border:1px solid var(--line)}
+.b.ga{background:var(--co);border-color:var(--co);color:#fff}
+.b.gb{border:1.5px solid var(--coink);color:var(--coink)}
+.b.gc{border:1.5px dashed var(--mute);color:var(--mute)}
+.b.first{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.card dl{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:6px 12px;margin:0;font-size:15px}
+.card dt{font-weight:600;color:var(--mute)}
+.card dd{margin:0}
+.card h4{font:600 15px "Space Grotesk",sans-serif;margin:6px 0 4px}
+.card ul{margin:0;padding-left:18px;font-size:15px}
+.card li{margin-bottom:5px}
+.hooks li{font-style:italic}
+.ev{background:var(--zone);padding:10px 12px}
+.ev ul{font-size:14px}
+@media(max-width:600px){.card dl{grid-template-columns:minmax(0,1fr)}.card dt{margin-top:4px}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600;color:var(--mute)}.stack td:empty{display:none}}
+ol.dec{padding-left:22px}ol.dec li{margin-bottom:10px}
+ol.dec b{color:var(--coink)}
+footer{border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+code{font-size:14px;overflow-wrap:anywhere}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="strip band"><div class="wrap">
+<div class="meta">ModeAI LLP · Social media strategy · 15 December 2026 · Concepts for your decision</div>
+<h1>Sell proof to one buyer first: missed calls in US home services</h1>
+<p class="sub">What social content has been shown to sell software and AI services, which market to sell to, and 20 content concepts graded by their evidence.</p>
+</div></header>
+
+<section class="band"><div class="wrap first">
+<div>
+<h2>The answer</h2>
+<p class="note">Labels: <b>reported</b> = published by someone, not checked by us; <b>measured</b> = counted from our research files; <b>assumption</b> = our judgement.</p>
+<ol class="answer">
+<li><b>Nobody publishes &ldquo;this video sold X projects&rdquo;.</b>We found 53 public pieces of evidence and only 4 single post sales numbers (measured). Every agency client story in AI and automation came from a real person showing a real build, mostly long YouTube videos; in B2B services, from founder LinkedIn posts. No faceless or animation only content won agency clients in our sample.</li>
+<li><b>Avoid the audience trap.</b>The biggest AI automation channels earn mainly from courses and communities: 9 of 11 run a community, 1 mainly sells client work (measured). Their titles speak to sellers, so copying them attracts builders, not buyers.</li>
+<li><b>Sell one outcome to one buyer.</b>AI receptionist and missed call systems for US HVAC, plumbing, roofing and electrical firms. Then med spas, then property managers. CRM, automation, websites, custom software and ERP become the upsell.</li>
+<li><b>Motion graphics package real proof.</b>Real calls, real builds, real client numbers and Hassan's voice, explained with code made motion graphics. That also keeps the accounts inside the originality rules on Instagram, Facebook and YouTube.</li>
+<li><b>Build proof in 30 days, measure money from day one.</b>A live demo phone line, 3 paid pilots with publishing rights, a public price list, one keyword per concept, and &ldquo;How did you hear about us?&rdquo; on every form.</li>
+</ol>
+</div>
+<div class="panel">
+<h3>Which market to sell to</h3>
+<p class="note">12 markets scored 1 to 5 on deal size, urgency, reach through content, competition, fit and proof needed (scores are assumptions built on reported evidence).</p>
+<div class="bars" id="mkt"></div>
+</div>
+</div></section>
+
+<nav class="scroll" aria-label="Sections">
+<a href="#evidence">Evidence</a><a href="#market">Market</a><a href="#position">Positioning</a><a href="#concepts">20 concepts</a><a href="#run">How it runs</a><a href="#make">Production</a><a href="#first30">First 30 days</a><a href="#risks">Risks</a><a href="#decide">Decisions</a><a href="#accounts">Post Protocol and accounts</a><a href="#files">Files and limits</a>
+</nav>
+
+<section class="band" id="evidence"><div class="wrap">
+<h2>What actually sells services on social</h2>
+<p class="lede">About 190 targeted web searches across five research streams. Per video sales data barely exists in public, so we followed the cases that do exist and the buyer surveys around them.</p>
+<div class="tiles">
+<div class="tile"><div class="big">4</div><p>single post sales numbers found in public, 3 of them self reported by people selling LinkedIn services or courses (measured)</p></div>
+<div class="tile"><div class="big">0</div><p>cases of faceless or animation only content winning agency clients, out of 37 cases (measured; absence, not proof)</p></div>
+<div class="tile"><div class="big">94%</div><p>of B2B buyers ranked vendors before first contact; 77% bought the favourite (6sense 2025, reported)</p></div>
+<div class="tile"><div class="big">7%</div><p>of sales opportunities matched between what customers said and attribution software at Refine Labs (reported, 2022 to 2023)</p></div>
+<div class="tile"><div class="big">200K</div><p>view reel brought $10K a month of revenue; a 4M view reel brought followers (Sabrina Ramonov, self reported)</p></div>
+</div>
+<div class="two">
+<div>
+<h3>The audience trap, in one chart</h3>
+<p class="note">Reported audience size against where each creator's disclosed money comes from (peer audit, all reported).</p>
+<div class="bars" id="trap"></div>
+</div>
+<div>
+<h3>What the cases have in common</h3>
+<ul class="tight">
+<li><b>Show the build, make contact easy, offer a small paid first step.</b> A viewer's request after Nate Herk added an email to his descriptions started his agency (reported, third party). Liam Ottley sold $300 to $997 calls at about 10K subscribers; one became Morningside AI's first project (reported by Ottley).</li>
+<li><b>Closest case to ModeAI's offer:</b> a travel firm found Brendan Jowett on YouTube; his voice agent books 160 calls a month for them (reported by Jowett, unverified).</li>
+<li><b>Single LinkedIn posts close deals:</b> 4 qualified leads from one post (Lara Acosta, self reported); one post to a $14K a month deal in week 9 (DemandDept, vendor reported).</li>
+<li><b>Short form won clients for visual services,</b> such as web design reels (Blaze Smith, reported), not yet for automation.</li>
+<li><b>Search and directories can beat social:</b> Flow Ninja reports 300+ inbound leads in 2024 from search (reported); LowCode Agency's early clients came from a tool's expert directory (reported, older).</li>
+<li><b>Buyers want less selling:</b> 61% to 67% prefer buying without a sales rep (Gartner, reported). Content must answer price and risk before the call.</li>
+</ul>
+</div>
+</div>
+</div></section>
+
+<section class="band zone" id="market"><div class="wrap">
+<h2>Start with US home services, then med spas and property managers</h2>
+<div class="two">
+<div>
+<ul class="tight">
+<li><b>Best measured pain:</b> home service businesses miss 14% (CallRail, 1.1M leads) to 27% (Invoca, 60M+ calls) of calls; 78% of callers say they have abandoned a business after an unanswered call (CallRail 2025). All reported.</li>
+<li><b>Reachable owners who decide alone:</b> US small business owners use Facebook 59%, Instagram 43%, YouTube 40%, TikTok 33%, LinkedIn 31% (SBE Council, October 2025, reported).</li>
+<li><b>Fits what ModeAI builds:</b> 53% of HVAC firms run ServiceTitan or Housecall Pro style software (HVAC Industry Pulse 2025, reported); ModeAI already lists a Housecall Pro integration (internal).</li>
+<li><b>Main risk, crowding:</b> white label receptionists resell from $79 a month and Fiverr gigs from $30 (reported). Compete on integrations, recordings and published results, never price.</li>
+</ul>
+</div>
+<div>
+<ul class="tight">
+<li><b>Med spas</b> (Texas, Florida) and <b>property managers</b> (Florida) reuse the same engine, and ModeAI already works their owner groups (internal). Property managers using AI rose from 21% to 45% (IREM and AppFolio 2025, reported).</li>
+<li><b>Avoid UK Making Tax Digital:</b> real deadline, but buyers need HMRC recognised software set up by their accountant, and budgets are small.</li>
+<li><b>Gulf ERP only time boxed</b> (January to June 2027) with a local Odoo partner: concept 20.</li>
+<li><b>Price in USD for the US,</b> same package in GBP for the UK. Reported voice agent pricing: $500 to $5,000 setup plus $300 to $1,500 a month. Suggested start: $1,500 to $3,000 plus $500 to $1,000 a month after a paid pilot (assumption).</li>
+</ul>
+</div>
+</div>
+<h3 style="margin-top:22px">Which buyer on which platform</h3>
+<div class="scrollx"><table class="stack">
+<thead><tr><th>Platform</th><th>Main buyer here</th><th>Job</th><th>Lead concepts</th><th>Cadence (assumption)</th></tr></thead>
+<tbody id="plat"></tbody>
+</table></div>
+</div></section>
+
+<section class="band" id="position"><div class="wrap">
+<h2>Positioning: receipts, not tutorials</h2>
+<p class="quote">&ldquo;Missed calls are missed jobs. ModeAI builds an AI front desk that answers every call, books the job into the software you already use, and follows up until the customer says yes.&rdquo;</p>
+<div class="two">
+<div>
+<h3>Brand line for every market</h3>
+<p>ModeAI builds the systems that stop small businesses leaking revenue: missed calls, slow replies and manual admin. Built into the software you already use, priced in public, measured from your own logs.</p>
+<h3>Enemies to name</h3>
+<p>Voicemail, slow replies, tool sprawl, spreadsheets, and "AI agents" that are chatbots in a costume.</p>
+<h3>Title rule</h3>
+<p>The viewer is always the business owner: "your calls", "your CRM", "what this costs you". Never "how to build and sell AI agents".</p>
+</div>
+<div>
+<h3>Offer ladder (prices are assumptions)</h3>
+<div class="steps" style="grid-template-columns:minmax(0,1fr)">
+<div class="step"><b>Free</b><span>Front Desk Test, missed call calculator, demo line, blueprint PDF</span></div>
+<div class="step"><b>Paid pilot: the Missed Call Fix</b><span>AI receptionist that answers, books into their software and texts back callers it missed, for 30 days</span></div>
+<div class="step"><b>Monthly retainer</b><span>Front desk plus follow up automation, with a call minute allowance</span></div>
+<div class="step"><b>Expansion</b><span>CRM rebuild, website, review engine, custom internal tools, ERP</span></div>
+</div>
+</div>
+</div>
+</div></section>
+
+<section class="band zone" id="concepts"><div class="wrap">
+<h2>20 concepts, graded by evidence</h2>
+<p class="lede"><b>A</b>: public cases of this format winning clients for similar sellers. <b>B</b>: proven for B2B trust or leads, not yet for this exact buyer. <b>C</b>: a reasoned bet on a gap no peer covers. Hooks are templates: publish only what really happened and replace every [N] with a number you can show.</p>
+<div class="filters" role="group" aria-label="Filter concepts" id="filters"></div>
+<div class="count" id="count"></div>
+<div class="cards" id="cards"></div>
+</div></section>
+
+<section class="band" id="run"><div class="wrap">
+<h2>How the plan will run</h2>
+<p class="lede">The frame for the full calendar we write after you choose.</p>
+<h3>Content mix by job (assumption)</h3>
+<div class="mix"><div style="width:40%;background:var(--co)">Sales engines 40%</div><div style="width:35%;background:#0b0d14">Trust and search 35%</div><div style="width:25%;background:#6b7799">Reach 25%</div></div>
+<p class="note">Weighted toward buyer content on purpose: in the cases found, a reel that reached fewer people but spoke to buyers beat a viral one on revenue.</p>
+<h3 style="margin-top:20px">From post to booked call</h3>
+<div class="steps">
+<div class="step"><b>1. One action per post</b><span>Call the demo line, or comment the concept's keyword</span></div>
+<div class="step"><b>2. Keyword triggers a DM</b><span>Calculator, test, rate card or blueprint. Automated DMs reportedly open 70% to 90% (ManyChat, vendor)</span></div>
+<div class="step"><b>3. Booking with times shown at once</b><span>Lifted form to meeting from about 30% to 66.7% (Chili Piper 2025, reported); same day bookings show 82% to 92% (reported)</span></div>
+<div class="step"><b>4. "How did you hear about us?"</b><span>Required free text, copied into the CRM</span></div>
+<div class="step"><b>5. Retarget viewers</b><span>Receipts and demo clips on Meta, CPM about $14 to $15 (2026 roundups, reported)</span></div>
+<div class="step"><b>6. Own the list</b><span>Weekly email with one build; monthly Live Build Night</span></div>
+</div>
+<div class="two" style="margin-top:12px">
+<div>
+<h3>Hook and retention rules</h3>
+<ol class="dec">
+<li><b>First frame</b> shows the result or the pain (Jon Youshaei, reported).</li>
+<li><b>Name the buyer</b> in line one; add an enemy where it fits.</li>
+<li><b>The second line proves</b> the promise; most drop off comes when it fails (Creator Lane, reported).</li>
+<li><b>Re-hook</b> every few beats (Kallaway, reported).</li>
+<li><b>Payoff</b> at about 50% to 75% of the video (measured in ModeAI's dessert research, different niche).</li>
+<li><b>Captions burned in</b>; assume sound off.</li>
+<li><b>Test 5 hooks</b> on one body; keep the best 2 on your own numbers.</li>
+<li><b>YouTube titles:</b> prohibition or confession, obstacle removed, result withheld (measured on search in November 2026, dessert niche).</li>
+<li><b>Full value in the post</b>, ask in private (Natividad, Hormozi; reported).</li>
+<li><b>Never publish a number</b> you cannot show.</li>
+</ol>
+</div>
+<div>
+<h3>Measurement, and when to scale or cut</h3>
+<ul class="tight">
+<li><b>North star:</b> qualified owner calls booked per week, then pipeline and revenue by concept.</li>
+<li><b>Tracking:</b> one keyword per concept, one demo phone number per platform, UTM tags on every link, the "How did you hear" answer, a CRM source field.</li>
+<li><b>Weekly scorecard:</b> views, sends and saves per 1,000 reach, keyword comments, DMs, demo calls, tests requested, calls booked, proposals, revenue won.</li>
+<li><b>Each concept gets 6 posts over 3 weeks.</b> Scale it if it brings at least 1 booked call or sits in the top quarter for sends and saves. Cut it if it sits in the bottom half and started no conversations. Each card has its own rule too.</li>
+</ul>
+</div>
+</div>
+</div></section>
+
+<section class="band zone" id="make"><div class="wrap">
+<h2>Production: Claude runs the motion, people supply the proof</h2>
+<div class="scrollx"><table class="stack">
+<thead><tr><th>Job</th><th>Tool</th><th>Who</th><th>Cost and licence (verify before use)</th></tr></thead>
+<tbody id="prod"></tbody>
+</table></div>
+<div class="two" style="margin-top:20px">
+<div>
+<h3>Originality decides whether motion graphics help or hurt</h3>
+<p>Instagram removes accounts that mostly post material they did not create or materially edit from recommendations to non followers; Meta cuts distribution for repeated reuse (July 2025); YouTube's inauthentic content policy targets mass produced, repetitive videos (July 2025, tightened July 2026). All reported. A template where only the words change is the risk, so every video carries its own real build, call, result or data set.</p>
+</div>
+<div>
+<h3>AI labels</h3>
+<p>Label realistic AI footage and realistic cloned voices on YouTube, TikTok and Meta. Pure motion graphics and screen recordings generally fall outside those rules (prior knowledge, verify). Never use AI footage to fake a product, a client or a result.</p>
+</div>
+</div>
+</div></section>
+
+<section class="band" id="first30"><div class="wrap">
+<h2>The first 30 days: build proof before scale</h2>
+<div class="steps" id="sprint"></div>
+</div></section>
+
+<section class="band zone" id="risks"><div class="wrap">
+<h2>Risks and checks</h2>
+<ul class="tight" id="risklist"></ul>
+</div></section>
+
+<section class="band" id="decide"><div class="wrap">
+<h2>Seven decisions we need from you</h2>
+<ol class="dec" id="declist"></ol>
+</div></section>
+
+<section class="band zone" id="accounts"><div class="wrap">
+<h2>Post Protocol is a hook pack store: copy its funnel, not its claims</h2>
+<div class="two">
+<div>
+<p><b>Thepostprotocol</b> (Instagram <code>@thepostprotocol</code>, YouTube <code>@Thepostprotocol</code>, thepostprotocol.com) has about 35K Instagram followers and 209K views on one reel (reported by a third party audit). It sells hook packs at $29.98 to $99.80 and an $8.89 a month membership (reported, own site), teaching hooks, visual hooks, pattern interrupts and positioning. The audit confirms its open loop technique is real, but its "4.6M views" proof could not be found.</p>
+<p><b>The funnel worth copying:</b> a viral example, the named pattern, "comment a keyword", a free tool by DM, then a paid offer.</p>
+<p class="note">110 more accounts are in <code>evidence/strategy-accounts-111.csv</code>; 40 were confirmed by a search result this session and 71 still need checking.</p>
+</div>
+<div class="scrollx"><table>
+<thead><tr><th>Take this</th><th>From (audience as reported)</th></tr></thead>
+<tbody id="takes"></tbody>
+</table></div>
+</div>
+</div></section>
+
+<footer class="band" id="files"><div class="wrap">
+<h3>Files and limits</h3>
+<p>Everything is in the <code>modeai-social-strategy/</code> folder of the repository: <code>strategy.md</code> (this document as text), <code>scripts/concepts.py</code> (the 20 concepts as data), and <code>evidence/</code> with the 53 content to sales cases, 111 strategy accounts with the hooks playbook, 12 scored markets, platform and production research, and 35 audited agencies.</p>
+<p>Limits: this research ran in a cloud session that could search the web but could not open most pages (mode-ai.co, HubSpot and the social platforms were blocked), so figures come from search results. The search allowance for one turn ran out at about 37 searches per stream, and the Ahrefs and Similarweb connectors failed to connect. A follow up can verify the unconfirmed accounts; real scraping of view counts and ad libraries can run from the Mac session with Claude in Chrome.</p>
+</div></footer>
+
+<script type="application/json" id="data">__CONCEPTS_JSON__</script>
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+
+const markets=[
+["AI receptionist, US home services","HVAC, plumbing, roofing, electrical",3.80,"Primary","hi"],
+["AI receptionist and booking, US med spas","Texas, Florida",3.65,"Second","hi"],
+["Automation for property managers","Florida, real estate investors",3.40,"Third","hi"],
+["ERP and e-invoicing, UAE and Saudi","Odoo, Zoho; 2027 deadlines",3.40,"Option","mid"],
+["AI intake, small US law firms","after case studies exist",3.35,"Next","mid"],
+["MVPs for non technical founders","crowded",3.25,"Inbound",""],
+["Custom AI agents, mid sized firms","",3.20,"Upsell",""],
+["CRM and automation alone","",3.15,"Back end",""],
+["Dental practices","",3.10,"Later",""],
+["Shopify and Webflow for DTC","",2.75,"Add on",""],
+["UK Making Tax Digital tools","",2.55,"Avoid","avoid"],
+["Auto dealers and detailing","not researched yet",2.50,"Park",""]];
+$('mkt').innerHTML=markets.map(m=>`<div class="row"><div class="lab">${esc(m[0])}${m[1]?`<small>${esc(m[1])}</small>`:''}<div class="track"><div class="fill ${m[4]==='hi'?'hi':m[4]==='mid'?'mid':''}" style="width:${(m[2]/5*100).toFixed(1)}%"></div></div></div><div class="tag ${m[4]==='hi'?'hi':m[4]==='avoid'?'avoid':''}">${esc(m[3])} ${m[2].toFixed(2)}</div></div>`).join('');
+
+const trap=[
+["Nate Herk","about 1M subscribers",1000,"Skool community; sold his agency share","c"],
+["Liam Ottley","about 864K",864,"Accelerator program plus agency","m"],
+["Nick Saraev","484K to 656K",570,"Maker School, $250K to $330K a month (self reported)","c"],
+["Ben van Sprundel (Ben AI)","about 300K",300,"Community plus 5 client capped service","m"],
+["Helena Liu","about 279K",279,"Patreon, templates, paid community","c"],
+["Jack Roberts","250K+ (own claim)",250,"Paid community","c"],
+["Mark Kashef","83K to 93K",88,"Consultancy, 200+ projects: client work","w"],
+["Finsweet","about 27K",27,"Webflow agency services: client work","w"],
+["Simple Strat (HubSpot)","20K to 25K",22,"HubSpot consulting; says tutorials bring leads","w"]];
+$('trap').innerHTML=trap.map(t=>`<div class="row" style="grid-template-columns:minmax(0,1fr)"><div class="lab"><b>${esc(t[0])}</b> · ${esc(t[1])}<div class="track"><div class="fill ${t[4]==='w'?'hi':t[4]==='m'?'mid':''}" style="width:${Math.max(2,t[2]/10)}%"></div></div><small>${esc(t[3])}</small></div></div>`).join('');
+
+const plat=[
+["YouTube","Home service owners, property managers","Search and proof: the sales engine","Blueprint, Priced in Public, Which Should I Buy, Software You Already Pay For, Front Desk Test, Receipts, Live Build Night","1 long video every 2 weeks in month 1, then weekly; Shorts cut from each"],
+["Facebook","Home service owners; Texas med spa and Florida property manager groups","Reach where owners are; helpful group answers; retargeting ads","Demo Line, Missed Call Math, Owner Questions, Front Desk Test clips","The same 4 short videos a week as Reels"],
+["Instagram","Med spas first, home services second","Reach plus DM keyword capture","Demo Line, Revenue Leak X-ray, Steal This System, Would You Call This Business, Spreadsheet to System","4 Reels and 2 carousels a week"],
+["TikTok","Home service and med spa owners","Reach and search; the hook test lab","Demo Line, Owner Questions, Missed Call Math, Would You Call This Business","4 a week; brands posting 37% more got 48% fewer views per post (Metricool 2026, reported)"],
+["LinkedIn (Hassan)","Mid sized firm ops leaders, property and law firms, Gulf firms, partners","Trust, referrals, the larger projects","Build Notes, Speed to Lead Report, Receipts, Rescue and Migration, What We Would Not Automate, Deadline Desk","3 posts a week, 1 a document"],
+["X","Founders and tech buyers","Lowest priority; distribution","Build Notes, Rescue and Migration, report threads","3 to 5 reposts a week"]];
+$('plat').innerHTML=plat.map(r=>`<tr>${r.map((c,i)=>i?`<td>${esc(c)}</td>`:`<td><b>${esc(c)}</b></td>`).join('')}</tr>`).join('');
+
+const C=JSON.parse($('data').textContent);
+const groups=[["All",()=>true],["Start first",c=>c.first],["Grade A",c=>c.grade==="A"],["Grade B",c=>c.grade==="B"],["Grade C",c=>c.grade==="C"],["Sales engine",c=>c.tier==="Sales engine"],["Trust and search",c=>c.tier==="Trust and search"],["Reach",c=>c.tier==="Reach"],["Expansion",c=>c.tier==="Expansion"]];
+let cur=0;
+const card=c=>`<article class="card" id="c${c.n}">
+<header><div class="num">${c.n}</div><div><h3>${esc(c.name)}</h3><div class="badges"><span class="b g${c.grade.toLowerCase()}">Grade ${esc(c.grade)}</span><span class="b">${esc(c.tier)}</span><span class="b">${esc(c.start)}</span>${c.first?'<span class="b first">Start first</span>':''}<span class="b">Keyword ${esc(c.key)}</span></div></div></header>
+<p style="margin:0">${esc(c.idea)}</p>
+<dl><dt>Buyer</dt><dd>${esc(c.buyer)}</dd><dt>Sells</dt><dd>${esc(c.sells)}</dd><dt>Where</dt><dd>${esc(c.platforms)}</dd><dt>Made with</dt><dd>${esc(c.make)}</dd></dl>
+<div><h4>Hook templates</h4><ul class="hooks">${c.hooks.map(h=>`<li>${esc(h)}</li>`).join('')}</ul></div>
+<dl><dt>Call to action</dt><dd>${esc(c.cta)}</dd></dl>
+<div class="ev"><h4>Evidence</h4><ul>${c.evidence.map(e=>`<li>${esc(e)}</li>`).join('')}</ul></div>
+<dl><dt>Why it lasts</dt><dd>${esc(c.long_term)}</dd><dt>Measure</dt><dd>${esc(c.kpi)}</dd><dt>Cut or change</dt><dd>${esc(c.kill)}</dd>${c.risk?`<dt>Watch out</dt><dd>${esc(c.risk)}</dd>`:''}</dl>
+</article>`;
+const render=()=>{const f=groups[cur][1];const list=C.filter(f);$('cards').innerHTML=list.map(card).join('');$('count').textContent=`Showing ${list.length} of ${C.length} concepts`;document.querySelectorAll('#filters button').forEach((b,i)=>b.setAttribute('aria-pressed',i===cur?'true':'false'))};
+$('filters').innerHTML=groups.map((g,i)=>`<button type="button" id="f${i}" aria-pressed="false">${esc(g[0])}</button>`).join('');
+$('filters').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=+b.id.slice(1);render()});
+render();
+
+const prod=[
+["Scripts, storyboards, hooks","Claude","Claude drafts, Hassan approves","None"],
+["Motion graphics: maps, counters, transcripts, price bars, dashboards","Remotion (React to MP4), or HTML/CSS/GSAP recorded with Playwright and ffmpeg, or Claude Motion artifacts (MP4 export)","Claude, fully in code","Remotion free including commercial use up to 3 employees; from 4 people about $25 per seat a month, and anyone prompting an AI agent counts as a seat (reported, confirm on remotion.pro). HTML route free"],
+["Real proof: builds, calls, dashboards","Screen recorder; Claude in Chrome on the Mac for web apps","Team, with Claude","None"],
+["Voice","Hassan's own voice (recommended)","Hassan, about 10 minutes a week","None"],
+["Synthetic voice, if used","ElevenLabs","Claude via API or browser","Free plan has no commercial licence and needs elevenlabs.io in the title; Starter about $5 to $6 a month (reported)"],
+["Captions","Whisper (open source)","Claude","Free"],
+["AI footage for scene setting only","Google Flow (Veo)","Claude through Chrome on the Mac, you approve each","50 free credits a day reported; Pro $19.99 for 1,000; visible watermark reportedly gone only on Ultra; SynthID always; Veo 3.1 Fast and Quality reportedly left Flow on 5 December 2026"],
+["Music","TikTok Commercial Music Library, YouTube Audio Library","Claude","Free; no trending copyrighted songs on business accounts"],
+["Calculator, rate card, report and blueprint pages, thumbnails","HTML built by Claude","Claude","None"],
+["Comment to DM automation","ManyChat","A person signs up; Claude writes the flows","Paid plan likely needed (not checked)"]];
+$('prod').innerHTML=prod.map(r=>`<tr>${r.map((c,i)=>i?`<td>${esc(c)}</td>`:`<td><b>${esc(c)}</b></td>`).join('')}</tr>`).join('');
+
+const sprint=[
+["Website","Keep the 5 testimonials (Nexus Labs, Fynlo, Orion SaaS, Helion Tech, Metrify) only if they are real clients who agreed; we could not find them. Add pricing, the demo line, same day booking, and a required \"How did you hear about us?\""],
+["Demo receptionists","HVAC and plumbing in week 1, med spa and property manager in week 3, one tracking number per platform"],
+["Three paid pilots","Home services, reduced price in exchange for publishing rights to results and call logs; check which existing clients can be filmed"],
+["Speed to Lead Report 1","Contact 100 HVAC companies in one Texas metro; publish totals in week 5"],
+["Capture tools","Calculator page, blueprint PDF, rate card, Front Desk Test form, ManyChat keyword flows"],
+["Accounts","YouTube, Instagram professional, TikTok business, Facebook page, Hassan's LinkedIn rewritten around the wedge, X. No existing ModeAI social accounts were found in search"],
+["Production decisions","Hassan's voice; Remotion if 3 people or fewer, otherwise the HTML route; one visual identity from the Revenue Leak X-ray"]];
+$('sprint').innerHTML=sprint.map((s,i)=>`<div class="step"><b>${i+1}. ${esc(s[0])}</b><span>${esc(s[1])}</span></div>`).join('');
+
+const risks=[
+["Call recordings","Some US states, including California and Florida, need every party's consent (prior knowledge). Legal check; publish staged or consenting calls only."],
+["Texting back","Under US TCPA rules, only text people who called first (ModeAI's own notes)."],
+["Health data","Med spas and dental practices need a privacy check before patient data passes through ModeAI's systems."],
+["The report's enquiries","One honest enquiry and one call per business, no fake bookings, totals only, never named."],
+["Claims","No \"$X per missed call\" or any number without a source; the common ones are untraceable (reported)."],
+["Software names","Use them descriptively; no partner logos until ModeAI joins the partner programme."],
+["Gulf dates","Confirm on the UAE Ministry of Finance and ZATCA sites before publishing."],
+["Crowded niche","Differentiate on integrations, receipts and honesty, not price."]];
+$('risklist').innerHTML=risks.map(r=>`<li><b>${esc(r[0])}:</b> ${esc(r[1])}</li>`).join('');
+
+const dec=[
+["Market","approve US home services first, then med spas and property managers, or name another first market."],
+["Face and voice","is Hassan's real voice fine on every video, and his face for Live Build Night?"],
+["Team size","with 3 people or fewer Remotion is free; above that we use the free HTML route or a paid seat."],
+["Pilots","the price of the first 3 pilots and the publishing rights we ask for."],
+["Gulf","run the Deadline Desk (concept 20)? It needs a local Odoo partner and the sister team."],
+["Existing clients","which ones can be filmed?"],
+["Testimonials","are the website testimonials from real clients who agreed?"]];
+$('declist').innerHTML=dec.map(d=>`<li><b>${esc(d[0])}:</b> ${esc(d[1])}</li>`).join('');
+
+const takes=[
+["Short form hooks, re-hooks, rhythm","Kallaway (about 492K across YouTube and Instagram)"],
+["First frame rule for Shorts","Jon Youshaei"],
+["Ideas from outliers; analysis videos as proof","Paddy Galloway (about 530K; reportedly hired by MrBeast after his analysis videos)"],
+["YouTube titles and packaging","Jake Thomas (Creator Hooks); Ed Lawrence (Film Booth, 376K)"],
+["Specific, concrete marketing","Harry Dry (Marketing Examples, about 130K subscribers)"],
+["LinkedIn post structure","Lara Acosta (367K)"],
+["LinkedIn as a system; monthly workshops","Justin Welsh (about 520K); Matt Gray (918K)"],
+["Dark social, self reported attribution","Chris Walker (Refine Labs, 164K)"],
+["Distribute each piece many times","Ross Simmonds (Foundation)"],
+["Full value inside the post","Amanda Natividad (SparkToro)"],
+["Lead magnets; give in public, ask in private","Alex Hormozi"],
+["Contrarian positioning and an enemy","Codie Sanchez (9M+ combined)"],
+["Being oversubscribed","Daniel Priestley"],
+["B2B positioning","April Dunford"],
+["Teaching carousels","Chris Do (The Futur)"]];
+$('takes').innerHTML=takes.map(t=>`<tr><td>${esc(t[0])}</td><td>${esc(t[1])}</td></tr>`).join('');
+}
+</script>
+</body>
+</html>
