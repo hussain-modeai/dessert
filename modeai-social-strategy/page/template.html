@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ModeAI social strategy</title>
-<meta name="claude:search" content="A strategy document for a small software and AI automation agency: what social content has been shown to sell services, which buyer market to target first, and 20 content concepts graded by evidence. Laid out like an engineering datasheet with a cobalt title strip, ranked bar charts, filterable concept cards and decision lists. Also a content plan, a go to market brief and a social media playbook.">
+<meta name="claude:search" content="A strategy document for a small software and AI automation agency: what social content has been shown to sell services, which buyer market to target first, and 20 content concepts graded by evidence, with creative direction: the sets each video is filmed in, signature brand assets and phone sized style frames. Laid out like an engineering datasheet with a cobalt title strip, ranked bar charts, filterable concept cards and decision lists. Also a content plan, a go to market brief and a social media playbook.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
@@ -98,6 +98,44 @@ ol.dec{padding-left:22px}ol.dec li{margin-bottom:10px}
 ol.dec b{color:var(--coink)}
 footer{border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
 code{font-size:14px;overflow-wrap:anywhere}
+.night{color-scheme:dark;background:var(--bg);color:var(--ink)}
+.night .lede{color:var(--mute)}
+.frames{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,2vw,24px);margin:22px 0 14px}
+@media(max-width:960px){.frames{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.frames figure{margin:0}
+.frames svg{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:18px;background:#070a14}
+.frames figcaption{font-size:14px;margin-top:8px;color:var(--mute)}
+.frames figcaption b{display:block;color:var(--ink);font:600 16px/1.3 "Space Grotesk",sans-serif}
+.sigs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px;margin-top:12px}
+@media(max-width:860px){.sigs{grid-template-columns:minmax(0,1fr)}}
+.sig{border-top:1px solid var(--line);padding:12px 0}
+.sig b{display:block;font:600 18px/1.25 "Space Grotesk",sans-serif;margin-bottom:4px}
+.sig p{font-size:15px;margin:0 0 6px}
+.sig small{display:block;font-size:13px;color:var(--mute)}
+.sets{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:16px;margin:16px 0 24px}
+.set{background:var(--bg);border:1px solid var(--line);padding:18px}
+.set .k{font-size:13px;color:var(--mute);margin-bottom:2px}
+.set dl{display:grid;grid-template-columns:6.8em minmax(0,1fr);gap:6px 12px;margin:10px 0 0;font-size:15px}
+.set dt{font-weight:600;color:var(--mute)}.set dd{margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:13px;padding:3px 8px;border:1px solid var(--line)}
+@media(max-width:600px){.set dl{grid-template-columns:minmax(0,1fr)}.set dt{margin-top:4px}}
+.planc svg{display:block;width:100%;max-width:420px;height:auto;margin:10px auto 0}
+.pl-d{fill:var(--bg);stroke:var(--ink);stroke-width:1.5}
+.pl-f{fill:none;stroke:var(--mute);stroke-width:1.2}
+.pl-x{fill:none;stroke:var(--mute);stroke-dasharray:5 4}
+.pl-t{fill:var(--ink);font:14px Inter,system-ui,sans-serif}
+.pl-m{fill:var(--co)}
+.pl-k{fill:var(--coink);opacity:.14}
+ul.donts{margin:0;padding-left:20px}ul.donts li{margin-bottom:9px}
+details.src summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+details.src ul{columns:2 300px;font-size:14px}
+@keyframes ring{from{opacity:.85;transform:scale(.6)}to{opacity:0;transform:scale(1.25)}}
+@keyframes scan{from{transform:translateY(0)}to{transform:translateY(330px)}}
+.ringa{transform-box:fill-box;transform-origin:center;animation:ring 1.8s ease-out infinite}
+.ringb{animation-delay:.9s}
+.scan{animation:scan 7s linear infinite alternate}
+@media(prefers-reduced-motion:reduce){.ringa,.scan{animation:none}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -129,7 +167,7 @@ code{font-size:14px;overflow-wrap:anywhere}
 </div></section>
 
 <nav class="scroll" aria-label="Sections">
-<a href="#evidence">Evidence</a><a href="#market">Market</a><a href="#position">Positioning</a><a href="#concepts">20 concepts</a><a href="#run">How it runs</a><a href="#make">Production</a><a href="#first30">First 30 days</a><a href="#risks">Risks</a><a href="#decide">Decisions</a><a href="#accounts">Post Protocol and accounts</a><a href="#files">Files and limits</a>
+<a href="#evidence">Evidence</a><a href="#market">Market</a><a href="#position">Positioning</a><a href="#concepts">20 concepts</a><a href="#look">Look and feel</a><a href="#sets">Sets and references</a><a href="#run">How it runs</a><a href="#make">Production</a><a href="#first30">First 30 days</a><a href="#risks">Risks</a><a href="#decide">Decisions</a><a href="#accounts">Post Protocol and accounts</a><a href="#files">Files and limits</a>
 </nav>
 
 <section class="band" id="evidence"><div class="wrap">
@@ -219,6 +257,112 @@ code{font-size:14px;overflow-wrap:anywhere}
 <div class="filters" role="group" aria-label="Filter concepts" id="filters"></div>
 <div class="count" id="count"></div>
 <div class="cards" id="cards"></div>
+</div></section>
+
+<section class="band night" id="look"><div class="wrap">
+<h2>Look and feel: a calm night shift operator who shows receipts</h2>
+<p class="lede">Every video lives in the minute a small business phone rings and nobody can pick up, and in the place where the fix gets built. Copy each format from a channel that already proved it, add six signatures that are ours, and film in five sets. Only one set needs Hassan on camera.</p>
+<div class="frames">
+<figure><svg viewBox="0 0 270 480" role="img" aria-label="Demo Line first frame: a dark front desk at 2:14 AM, an empty chair, the phone lighting up, and the AI shown as a waveform.">
+<defs><radialGradient id="glow"><stop offset="0" stop-color="#1240e0" stop-opacity=".55"/><stop offset="1" stop-color="#1240e0" stop-opacity="0"/></radialGradient></defs>
+<text x="22" y="52" font-family="Space Grotesk, Inter, sans-serif" font-size="30" font-weight="600" fill="#e9ecf6">2:14 AM</text>
+<text x="22" y="74" font-family="Space Grotesk, Inter, sans-serif" font-size="13" fill="#a4abc4">Ring 1 · Central time</text>
+<g fill="none" stroke="#26304f"><rect x="24" y="112" width="74" height="62"/><path d="M24 126h74M42.5 126v48M61 126v48M79.5 126v48M24 142h74M24 158h74"/></g>
+<rect x="62" y="143" width="17" height="14" fill="#1240e0"/>
+<circle cx="214" cy="140" r="24" fill="none" stroke="#3a4670" stroke-width="2"/>
+<path d="M214 140L225.0 135.3M214 140L231.9 138.1" stroke="#a4abc4" stroke-width="2.5" stroke-linecap="round"/>
+<rect x="166" y="226" width="56" height="74" rx="9" fill="#10162b" stroke="#26304f"/>
+<circle cx="90" cy="286" r="64" fill="url(#glow)"/>
+<circle class="ringa" cx="90" cy="286" r="34" fill="none" stroke="#3d6bff" stroke-width="2"/>
+<circle class="ringa ringb" cx="90" cy="286" r="34" fill="none" stroke="#3d6bff" stroke-width="2"/>
+<rect x="0" y="300" width="270" height="10" fill="#1a2443"/>
+<rect x="18" y="310" width="234" height="66" fill="#0d1326"/>
+<rect x="70" y="270" width="40" height="9" rx="4.5" fill="#6d8dff"/>
+<rect x="66" y="278" width="48" height="22" rx="4" fill="#1240e0"/>
+<text x="22" y="410" font-family="Space Grotesk, Inter, sans-serif" font-size="19" font-weight="600" fill="#ffffff">No heat call.</text>
+<text x="22" y="434" font-family="Space Grotesk, Inter, sans-serif" font-size="19" font-weight="600" fill="#ffffff">Nobody's in the office.</text>
+<rect x="22.0" y="455.0" width="4" height="6" rx="2" fill="#3d6bff"/><rect x="29.2" y="453.0" width="4" height="10" rx="2" fill="#3d6bff"/><rect x="36.4" y="450.0" width="4" height="16" rx="2" fill="#3d6bff"/><rect x="43.6" y="453.5" width="4" height="9" rx="2" fill="#3d6bff"/><rect x="50.8" y="447.0" width="4" height="22" rx="2" fill="#3d6bff"/><rect x="58.0" y="443.0" width="4" height="30" rx="2" fill="#3d6bff"/><rect x="65.2" y="449.0" width="4" height="18" rx="2" fill="#3d6bff"/><rect x="72.4" y="452.0" width="4" height="12" rx="2" fill="#3d6bff"/><rect x="79.6" y="445.0" width="4" height="26" rx="2" fill="#3d6bff"/><rect x="86.8" y="441.0" width="4" height="34" rx="2" fill="#3d6bff"/><rect x="94.0" y="448.0" width="4" height="20" rx="2" fill="#3d6bff"/><rect x="101.2" y="451.0" width="4" height="14" rx="2" fill="#3d6bff"/><rect x="108.4" y="444.0" width="4" height="28" rx="2" fill="#3d6bff"/><rect x="115.6" y="449.0" width="4" height="18" rx="2" fill="#3d6bff"/><rect x="122.8" y="453.0" width="4" height="10" rx="2" fill="#3d6bff"/><rect x="130.0" y="446.0" width="4" height="24" rx="2" fill="#3d6bff"/><rect x="137.2" y="450.0" width="4" height="16" rx="2" fill="#3d6bff"/><rect x="144.4" y="454.0" width="4" height="8" rx="2" fill="#3d6bff"/><rect x="151.6" y="452.0" width="4" height="12" rx="2" fill="#3d6bff"/><rect x="158.8" y="455.0" width="4" height="6" rx="2" fill="#3d6bff"/>
+<text x="248" y="462" font-family="Space Grotesk, Inter, sans-serif" font-size="11" fill="#a4abc4" text-anchor="end">AI voice</text>
+</svg><figcaption><b>Demo Line, first frame</b>The Night Desk, drawn in code. The AI is a waveform, labelled.</figcaption></figure>
+<figure><svg viewBox="0 0 270 480" role="img" aria-label="Missed Call Math first frame: owners guessed they answer 97% of calls; measured, they answered 66%.">
+<text x="22" y="48" font-family="Space Grotesk, Inter, sans-serif" font-size="13" fill="#a4abc4">Missed Call Math</text>
+<text x="22" y="104" font-family="Space Grotesk, Inter, sans-serif" font-size="20" font-weight="600" fill="#e9ecf6">Owners guessed they</text>
+<text x="22" y="130" font-family="Space Grotesk, Inter, sans-serif" font-size="20" font-weight="600" fill="#e9ecf6">answer this many calls</text>
+<text x="20" y="196" font-family="Space Grotesk, Inter, sans-serif" font-size="64" font-weight="700" fill="#6d8dff">97%</text>
+<rect x="22" y="212" width="226" height="12" fill="#121a35"/><rect x="22" y="212" width="219" height="12" fill="#1240e0"/>
+<text x="22" y="282" font-family="Space Grotesk, Inter, sans-serif" font-size="20" font-weight="600" fill="#e9ecf6">Measured</text>
+<text x="20" y="348" font-family="Space Grotesk, Inter, sans-serif" font-size="64" font-weight="700" fill="#ff6b47">66%</text>
+<rect x="22" y="364" width="226" height="12" fill="#121a35"/><rect x="22" y="364" width="149" height="12" fill="#ff6b47"/>
+<text x="22" y="426" font-family="Space Grotesk, Inter, sans-serif" font-size="12" fill="#a4abc4">Home service companies,</text>
+<text x="22" y="443" font-family="Space Grotesk, Inter, sans-serif" font-size="12" fill="#a4abc4">Service Direct 2019 report (reported)</text>
+</svg><figcaption><b>Missed Call Math, first frame</b>Real figures with their source on screen.</figcaption></figure>
+<figure><svg viewBox="0 0 270 480" role="img" aria-label="Receipts end card: a printed thermal receipt marked sample, listing after hours calls, answered calls, jobs booked, value booked, and zero missed, built by ModeAI.">
+<path d="M48 36 H222 V414 L214.8 423 L207.5 414 L200.2 423 L193.0 414 L185.8 423 L178.5 414 L171.2 423 L164.0 414 L156.8 423 L149.5 414 L142.2 423 L135.0 414 L127.8 423 L120.5 414 L113.2 423 L106.0 414 L98.8 423 L91.5 414 L84.2 423 L77.0 414 L69.8 423 L62.5 414 L55.2 423 L48.0 414 Z" fill="#f4f1ea"/>
+<text x="135" y="70" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="18" font-weight="700" fill="#14161c" text-anchor="middle">MODEAI</text>
+<text x="135" y="90" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#14161c" text-anchor="middle">RECEIPT · SAMPLE</text>
+<path d="M60 108H210M60 262H210M60 320H210" stroke="#14161c" stroke-dasharray="3 3"/>
+<text x="60" y="134" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" fill="#14161c">Client</text><text x="210" y="134" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" fill="#14161c" text-anchor="end">Your shop</text><text x="60" y="156" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" fill="#14161c">Period</text><text x="210" y="156" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" fill="#14161c" text-anchor="end">30 days</text><text x="60" y="178" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" fill="#14161c">After hours calls</text><text x="210" y="178" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" fill="#14161c" text-anchor="end">112</text><text x="60" y="200" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" fill="#14161c">Answered</text><text x="210" y="200" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" fill="#14161c" text-anchor="end">112</text><text x="60" y="222" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" fill="#14161c">Jobs booked</text><text x="210" y="222" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" fill="#14161c" text-anchor="end">31</text><text x="60" y="244" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" fill="#14161c">Value booked</text><text x="210" y="244" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" fill="#14161c" text-anchor="end">$9,920</text>
+<text x="60" y="296" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#14161c">Missed</text><text x="210" y="296" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#c8371e" text-anchor="end">0</text>
+<text x="135" y="350" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" fill="#14161c" text-anchor="middle">Built by ModeAI</text>
+<text x="135" y="380" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#14161c" text-anchor="middle">That's the receipt.</text>
+<text x="135" y="458" font-family="Space Grotesk, Inter, sans-serif" font-size="12" fill="#a4abc4" text-anchor="middle">Sample values to show the look</text>
+</svg><figcaption><b>Receipts, end card</b>Printed on camera or drawn in code; real numbers only.</figcaption></figure>
+<figure><svg viewBox="0 0 270 480" role="img" aria-label="Revenue Leak X-ray: a cobalt scan line sweeps down a plumbing shop's day from 7 AM to 11 PM; four leaks glow orange and two booked calls show in blue.">
+<defs><linearGradient id="sg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1240e0" stop-opacity="0"/><stop offset="1" stop-color="#1240e0" stop-opacity=".45"/></linearGradient></defs>
+<path d="M36 96V452" stroke="#0f1733"/><path d="M72 96V452" stroke="#0f1733"/><path d="M108 96V452" stroke="#0f1733"/><path d="M144 96V452" stroke="#0f1733"/><path d="M180 96V452" stroke="#0f1733"/><path d="M216 96V452" stroke="#0f1733"/><path d="M252 96V452" stroke="#0f1733"/><path d="M0 110H270" stroke="#0f1733"/><path d="M0 146H270" stroke="#0f1733"/><path d="M0 182H270" stroke="#0f1733"/><path d="M0 218H270" stroke="#0f1733"/><path d="M0 254H270" stroke="#0f1733"/><path d="M0 290H270" stroke="#0f1733"/><path d="M0 326H270" stroke="#0f1733"/><path d="M0 362H270" stroke="#0f1733"/><path d="M0 398H270" stroke="#0f1733"/><path d="M0 434H270" stroke="#0f1733"/>
+<text x="22" y="48" font-family="Space Grotesk, Inter, sans-serif" font-size="13" fill="#a4abc4">Revenue Leak X-ray</text>
+<text x="22" y="74" font-family="Space Grotesk, Inter, sans-serif" font-size="17" font-weight="600" fill="#e9ecf6">A plumbing shop's Tuesday</text>
+<path d="M60 110V440" stroke="#3a4670" stroke-width="2"/>
+<text x="22" y="114.0" font-family="Space Grotesk, Inter, sans-serif" font-size="10.5" fill="#6f7899">7a</text><text x="22" y="196.5" font-family="Space Grotesk, Inter, sans-serif" font-size="10.5" fill="#6f7899">11a</text><text x="22" y="279.0" font-family="Space Grotesk, Inter, sans-serif" font-size="10.5" fill="#6f7899">3p</text><text x="22" y="361.5" font-family="Space Grotesk, Inter, sans-serif" font-size="10.5" fill="#6f7899">7p</text><text x="22" y="444.0" font-family="Space Grotesk, Inter, sans-serif" font-size="10.5" fill="#6f7899">11p</text><circle cx="60" cy="123.8" r="12" fill="#ff6b47" opacity=".25"/><circle cx="60" cy="123.8" r="5.5" fill="#ff6b47"/><text x="78" y="127.8" font-family="Space Grotesk, Inter, sans-serif" font-size="12.5" fill="#ffb4a3">Call during a job, missed</text><circle cx="60" cy="154.7" r="5.5" fill="#3d6bff"/><text x="78" y="158.7" font-family="Space Grotesk, Inter, sans-serif" font-size="12.5" fill="#c9d4ff">Booked by phone</text><circle cx="60" cy="218.3" r="12" fill="#ff6b47" opacity=".25"/><circle cx="60" cy="218.3" r="5.5" fill="#ff6b47"/><text x="78" y="222.3" font-family="Space Grotesk, Inter, sans-serif" font-size="12.5" fill="#ffb4a3">Quote never followed up</text><circle cx="60" cy="264.7" r="5.5" fill="#3d6bff"/><text x="78" y="268.7" font-family="Space Grotesk, Inter, sans-serif" font-size="12.5" fill="#c9d4ff">Booked by phone</text><circle cx="60" cy="334.1" r="12" fill="#ff6b47" opacity=".25"/><circle cx="60" cy="334.1" r="5.5" fill="#ff6b47"/><text x="78" y="338.1" font-family="Space Grotesk, Inter, sans-serif" font-size="12.5" fill="#ffb4a3">After hours call, voicemail</text><circle cx="60" cy="409.1" r="12" fill="#ff6b47" opacity=".25"/><circle cx="60" cy="409.1" r="5.5" fill="#ff6b47"/><text x="78" y="413.1" font-family="Space Grotesk, Inter, sans-serif" font-size="12.5" fill="#ffb4a3">Web form, no reply till 8 AM</text>
+<g class="scan"><rect x="0" y="80" width="270" height="28" fill="url(#sg)"/><rect x="0" y="107" width="270" height="2" fill="#6d8dff"/></g>
+<text x="22" y="468" font-family="Space Grotesk, Inter, sans-serif" font-size="11" fill="#a4abc4">Sample day to show the look</text>
+</svg><figcaption><b>Revenue Leak X-ray</b>The signature look: cobalt for answered, orange for leaks.</figcaption></figure>
+</div>
+<p class="note">Style frames to judge the look, drawn as still mock ups. The receipt and the X-ray day use sample values.</p>
+<h3 style="margin-top:26px">Six signatures that make it ours</h3>
+<div class="sigs" id="sigs"></div>
+</div></section>
+
+<section class="band zone" id="sets"><div class="wrap">
+<h2>Five sets, and the channel each concept copies</h2>
+<p class="lede">Copy formats, not audiences: each concept borrows a format a channel in the research already proved, never the AI creators' look, which sells to would be agency owners. Film where ModeAI really works; the night that matters is the customer's.</p>
+<div class="sets" id="setgrid"><article class="set planc"><div class="k">Set plan</div><h3>The Bench, from above</h3><svg viewBox="0 0 360 380" role="img" aria-label="The Bench seen from above: a desk with two monitors at the back, a phone on speaker at left, a receipt printer at right, Hassan in front with a microphone, a main camera facing him at eye level, a soft key light at 45 degrees, a second phone shooting the desk from above, and a cobalt lamp on the wall behind.">
+<path d="M12 34H348" class="pl-f"/>
+<text x="12" y="24" class="pl-t">Wall: a shelf for depth</text>
+<circle cx="326" cy="52" r="26" class="pl-k"/><circle cx="326" cy="52" r="9" class="pl-m"/>
+<text x="306" y="57" class="pl-t" text-anchor="end">Cobalt lamp</text>
+<rect x="56" y="82" width="248" height="122" class="pl-d"/>
+<rect x="76" y="90" width="98" height="9" class="pl-m"/><rect x="186" y="90" width="98" height="9" class="pl-m"/>
+<text x="180" y="120" class="pl-t" text-anchor="middle">Two monitors: the real build</text>
+<rect x="72" y="134" width="16" height="26" rx="3" class="pl-f"/>
+<rect x="148" y="140" width="76" height="16" rx="2" class="pl-f"/>
+<rect x="138" y="130" width="96" height="36" class="pl-x"/>
+<rect x="266" y="134" width="28" height="24" class="pl-f"/>
+<text x="68" y="190" class="pl-t">Phone on speaker</text>
+<text x="296" y="190" class="pl-t" text-anchor="end">Receipt printer</text>
+<circle cx="158" cy="214" r="4" class="pl-m"/>
+<circle cx="186" cy="234" r="17" class="pl-d"/>
+<text x="212" y="239" class="pl-t">Hassan</text>
+<path d="M36 300L170 226L176 250Z" class="pl-k"/>
+<rect x="18" y="296" width="30" height="16" rx="3" class="pl-m" transform="rotate(-30 33 304)"/>
+<text x="12" y="338" class="pl-t">Key light, 45 degrees</text>
+<path d="M186 252V318" class="pl-x"/>
+<rect x="174" y="320" width="24" height="15" rx="3" class="pl-m"/>
+<text x="206" y="332" class="pl-t">Main camera</text>
+<text x="206" y="350" class="pl-t">eye level, vertical</text>
+<text x="12" y="372" class="pl-t">Dashed box: second phone, top down</text>
+</svg><p class="note" style="margin-top:10px">One real desk does most of the talking parts. Two phones, one soft light and a cobalt lamp are enough; the receipt printer is optional. The main camera frames Hassan in the centre so the vertical shot also crops to 16:9. Kit list and the four questions for this part are in <code>creative-direction.md</code>.</p></article></div>
+<h3>Each concept: copy, our touch, set, mode</h3>
+<p class="note" style="margin:6px 0 14px">The eight grade A concepts plus the start first ones.</p>
+<div class="cards" id="looks"><article class="card"><h3>The other nine concepts</h3><p id="rest"></p><p class="note">Full set details, the kit list and the four questions for this part are in <code>creative-direction.md</code>.</p></article></div>
+<h3 style="margin-top:26px">One world, three market skins</h3>
+<div class="scrollx"><table class="stack" style="margin-top:10px">
+<thead><tr><th>Market</th><th>Props and sound</th><th>Words</th><th>Time stamps</th><th>Mode</th></tr></thead>
+<tbody id="skins"></tbody>
+</table></div>
+<h3 style="margin-top:26px">What not to do</h3>
+<ul class="donts" id="donts"></ul>
+<details class="src"><summary>Sources for this section</summary><ul id="lsrc"></ul></details>
 </div></section>
 
 <section class="band" id="run"><div class="wrap">
@@ -314,11 +458,12 @@ code{font-size:14px;overflow-wrap:anywhere}
 
 <footer class="band" id="files"><div class="wrap">
 <h3>Files and limits</h3>
-<p>Everything is in the <code>modeai-social-strategy/</code> folder of the repository: <code>strategy.md</code> (this document as text), <code>scripts/concepts.py</code> (the 20 concepts as data), and <code>evidence/</code> with the 53 content to sales cases, 111 strategy accounts with the hooks playbook, 12 scored markets, platform and production research, and 35 audited agencies.</p>
+<p>Everything is in the <code>modeai-social-strategy/</code> folder of the repository: <code>strategy.md</code> (this document as text), <code>scripts/concepts.py</code> (the 20 concepts as data), <code>creative-direction.md</code> (sets, signatures and the reference channel for each concept; data in <code>scripts/creative.py</code>), and <code>evidence/</code> with the 53 content to sales cases, 111 strategy accounts with the hooks playbook, 12 scored markets, platform and production research, and 35 audited agencies.</p>
 <p>Limits: this research ran in a cloud session that could search the web but could not open most pages (mode-ai.co, HubSpot and the social platforms were blocked), so figures come from search results. The search allowance for one turn ran out at about 37 searches per stream, and the Ahrefs and Similarweb connectors failed to connect. A follow up can verify the unconfirmed accounts; real scraping of view counts and ad libraries can run from the Mac session with Claude in Chrome.</p>
 </div></footer>
 
 <script type="application/json" id="data">__CONCEPTS_JSON__</script>
+<script type="application/json" id="lookdata">__CREATIVE_JSON__</script>
 <script>
 {
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -361,6 +506,18 @@ const plat=[
 $('plat').innerHTML=plat.map(r=>`<tr>${r.map((c,i)=>i?`<td>${esc(c)}</td>`:`<td><b>${esc(c)}</b></td>`).join('')}</tr>`).join('');
 
 const C=JSON.parse($('data').textContent);
+
+const L=JSON.parse($('lookdata').textContent);
+const setName=Object.fromEntries(L.SETS.map(x=>[x.key,x.name]));
+const cname=Object.fromEntries(C.map(c=>[c.n,c.name]));
+const dl=rows=>rows.map(([a,b])=>`<dt>${a}</dt><dd>${esc(b)}</dd>`).join('');
+$('sigs').innerHTML=L.SIGNATURES.map(g=>`<div class="sig"><b>${esc(g.name)}</b><p>${esc(g.what)}</p><small>${esc(g.why)}</small></div>`).join('');
+$('setgrid').insertAdjacentHTML('afterbegin',L.SETS.map(x=>`<article class="set"><div class="k">${esc(x.kind)}</div><h3>${esc(x.name)}</h3><dl>${dl([['Where',x.where],['Environment',x.environment],['Camera',x.camera],['Sound',x.sound],['Mode',x.mode],['Copy from',x.copy],['Evidence',x.evidence]])}<dt>Used by</dt><dd class="chips">${x.used_by.map(n=>`<span class="chip">${n}. ${esc(cname[n])}</span>`).join('')}</dd></dl></article>`).join(''));
+$('looks').insertAdjacentHTML('afterbegin',L.LOOKS.map(c=>`<article class="card"><header><div class="num">${c.n}</div><div><h3>${esc(c.name)}</h3><div class="badges">${c.sets.map(k=>`<span class="b">${esc(setName[k])}</span>`).join('')}</div></div></header><dl>${dl([['Copy from',c.copy],['Our touch',c.touch],['Mode',c.mode],['First frame',c.first],['Lead platforms',c.lead]])}</dl></article>`).join(''));
+$('rest').textContent=L.REST;
+$('skins').innerHTML=L.SKINS.map(k=>`<tr><td><b>${esc(k.market)}</b></td><td>${esc(k.props)}</td><td>${esc(k.words)}</td><td>${esc(k.time)}</td><td>${esc(k.mode)}</td></tr>`).join('');
+$('donts').innerHTML=L.DONTS.map(d=>`<li><b>Don't ${esc(d[0][0].toLowerCase()+d[0].slice(1))}.</b> ${esc(d[1])}</li>`).join('');
+$('lsrc').innerHTML=L.SOURCES.map(([t,u])=>`<li><a href="${esc(u)}">${esc(t)}</a></li>`).join('');
 const groups=[["All",()=>true],["Start first",c=>c.first],["Grade A",c=>c.grade==="A"],["Grade B",c=>c.grade==="B"],["Grade C",c=>c.grade==="C"],["Sales engine",c=>c.tier==="Sales engine"],["Trust and search",c=>c.tier==="Trust and search"],["Reach",c=>c.tier==="Reach"],["Expansion",c=>c.tier==="Expansion"]];
 let cur=0;
 const card=c=>`<article class="card" id="c${c.n}">

@@ -733,12 +733,24 @@ This is the frame for the full plan we write after you choose.
 | B2B positioning | April Dunford |
 | Teaching carousels | Chris Do (The Futur) |
 
+## 11. Look and feel: sets, signatures and who to copy
+
+Full direction in `creative-direction.md`. In short:
+
+- **The mode:** a calm night shift operator who shows receipts. Every video lives in the minute a small business phone rings and nobody can pick up, and in the place where the fix gets built. Not the loud AI creator look (it sells to would be agency owners), and never "replace your staff" (Artisan's "Stop Hiring Humans" billboards drew outrage and the company retreated from the slogan, reported).
+- **Copy formats, not audiences.** The Demo Line copies voice agent demos and vendor demo lines; Receipts copies Vendasta's AI receptionist case; the Blueprint copies business documentary channels; Priced in Public copies Ben AI; Which Should I Buy copies Goodspeed and Flow Ninja comparisons; the Software You Already Pay For copies Simple Strat's HubSpot Hacks; Build Notes copies Matt Gray and Lara Acosta; Missed Call Math copies Harry Dry and Zelios; the Speed to Lead Report copies Clio's secret shopper study; Would You Call This Business copies Blaze Smith and Post Protocol's funnel; the X-ray copies Zelios and Chris Do.
+- **Six signatures (the personal touch):** the receipt end card, two rings at the start, the AI as a waveform never a face, a timestamp on every scene, cobalt for answered and orange for missed, and one closing line ("That's the receipt").
+- **Five sets:** the Bench (Hassan's real desk, the only set that needs him on camera), the Night Desk (a front desk after hours drawn in code), the client's floor (filmed by clients on their phones), Screen world (screen recordings with code callouts), and the walk (weekly voice memo).
+- **Three market skins** of the same world: home services, med spas, property managers.
+- **Film where ModeAI really works.** No AI or stock footage passed off as a US office, a client or a result.
+
 ## Files
 
 **The strategy itself:**
 - `strategy.md`: this document.
 - `page/index.html`: the same strategy as a page.
-- `scripts/concepts.py`: the 20 concepts as data; `scripts/build.py` regenerates the concept sections here and the page.
+- `creative-direction.md`: sets, signatures, style frames and the reference channel for each of the best concepts; data in `scripts/creative.py`.
+- `scripts/concepts.py`: the 20 concepts as data; `scripts/build.py` regenerates the concept sections here, `creative-direction.md` and the page.
 
 **The evidence behind it (`evidence/`):**
 - `content-to-sales-findings.md` and `content-to-sales-cases.csv`: what content sold, 53 rows.
