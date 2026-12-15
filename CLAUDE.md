@@ -52,6 +52,12 @@ User's brief (2026-11-28): using all the research above, propose 20 conceptual d
 - Chrome, Flow and ElevenLabs only work from a Claude Code session on the user's Mac (`claude --chrome`), not from a cloud session.
 - Questions asked but not yet answered (confirm before starting; proposed defaults in brackets): footage AI only or AI + real hands-only filming [mix]; pure engagement or also the recipe book [engagement first, book as tiebreaker]; language [English + some Arabic/Gulf]; live research on YouTube / TikTok / vidIQ / Social Blade via Chrome [yes, on the Mac session].
 
+## Decision 2026-12-15: fully AI, no filming
+User decided: only Google Flow + other AI tools (ElevenLabs), no real filming. Final sheet: `faceless-dessert-research/concepts/fully-ai-concepts.xlsx` (built by `scripts/build_ai_concepts.py`; weights on the "Scoring method" tab drive scores). Research report: `reports/Winning dessert channels 30 concepts.md`; visual looks: `concepts/visual-direction.md`.
+- GO pick 1: The Midnight Display Case (AI character series, TikTok/Reels lead). GO pick 2: Dessert Atlas (narrated country series, YouTube long form lead). Season: Lantern Nights (Arabic, Ramadan ~8 Feb 2027, start production January). Backups: Grandma's Dessert Stories, Dessert Says.
+- Avoid as main: glass/impossible ASMR, sleep compilations, miniatures (views without followers, policy risk).
+- Flow model assumed: Gemini Omni Flash 1.2 (Veo 3.1 retired 2026-12-05, reported; verify in Flow).
+
 ## Working notes
 - Writing style used for the user's docs: plain sentences, no hyphenated compounds where avoidable, label every number as measured / reported / assumption.
 - Commit directly to `main`; pushes to this repo work.
