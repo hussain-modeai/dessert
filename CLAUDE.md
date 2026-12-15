@@ -59,5 +59,6 @@ User decided: only Google Flow + other AI tools (ElevenLabs), no real filming. F
 - Flow model assumed: Gemini Omni Flash 1.2 (Veo 3.1 retired 2026-12-05, reported; verify in Flow).
 
 ## Working notes
+- Standing rules from the user (2026-12-15): always produce videos for pick 1 (The Midnight Display Case) unless told otherwise; with every video, suggest a channel name; research the best performing reels and adapt their mechanic (never copy content, characters or look); NEVER post anything until the user explicitly approves the finished video. Episode packages live in `faceless-dessert-research/production/<concept>/`.
 - Writing style used for the user's docs: plain sentences, no hyphenated compounds where avoidable, label every number as measured / reported / assumption.
 - Commit directly to `main`; pushes to this repo work.
